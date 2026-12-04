@@ -1,3 +1,5 @@
+#  ⚠️ Formalization and Cross pollination of math across ecosystems are not full provenance, lineage, or authoritative this map seeks to map concepts not arbitrate origination in complex ecosystems 
+
 # Cross-Ecosystem Restriction Map & Domain Separation Audit: Spherepop-proof-attempt vs. NDH-Research-Pilot × epistemic-substrate-lab (v9.2)
 
 Audited Artifacts:
